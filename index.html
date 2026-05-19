@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velaris Studio Fine Jewelry | Modern Heirlooms</title>
+    <meta
+      name="description"
+      content="A polished interactive concept website for Velaris Studio, a fine jewelry store featuring curated collections, product preview, cart, and checkout flow."
+    />
+    <meta property="og:title" content="Velaris Studio Fine Jewelry" />
+    <meta
+      property="og:description"
+      content="Quiet luxury jewelry storefront concept with curated fine jewelry collections and an interactive cart."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement-bar" role="note">
+      <span>Complimentary insured shipping</span>
+      <span>Private bridal appointments available</span>
+      <span>Gift wrapping on every order</span>
+    </div>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand-lockup" href="#top" aria-label="Velaris Studio home" data-testid="link-home">
+          <img
+            src="./Velaris-Studio.jpg"
+            width="64"
+            height="64"
+            alt="Velaris Studio fine jewelry logo"
+            class="brand-mark"
+          />
+          <span class="brand-wordmark">
+            <span>Velaris Studio</span>
+            <small>Fine Jewelry</small>
+          </span>
+        </a>
+
+        <button
+          class="mobile-menu-button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-menu-toggle
+          data-testid="button-menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <button type="button" data-scroll-target="collections" data-testid="link-collections">Collections</button>
+          <button type="button" data-scroll-target="bespoke" data-testid="link-bespoke">Bespoke</button>
+          <button type="button" data-scroll-target="journal" data-testid="link-journal">Journal</button>
+          <button type="button" data-scroll-target="visit" data-testid="link-visit">Visit</button>
+        </div>
+
+        <div class="nav-actions">
+          <button
+            class="cart-button"
+            type="button"
+            aria-label="Open shopping bag"
+            data-cart-open
+            data-testid="button-cart"
+          >
+            Bag <span data-cart-count>0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero-section" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Fine jewelry for slow, luminous rituals</p>
+          <h1 id="hero-title">Modern heirlooms, composed in gold.</h1>
+          <p>
+            Velaris Studio imagines sculptural essentials for weddings, milestones, and
+            everyday signatures. This preview lets you browse the collection, open product
+            details, add pieces to a bag, and walk through a boutique checkout.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" type="button" data-scroll-target="collections" data-testid="button-shop-hero">
+              Shop new arrivals
+            </button>
+            <button class="secondary-button" type="button" data-scroll-target="visit" data-testid="button-appointment-hero">
+              Book a viewing
+            </button>
+          </div>
+          <div class="hero-stats" aria-label="Store highlights">
+            <span><strong>18k</strong> gold options</span>
+            <span><strong>8</strong> curated pieces</span>
+            <span><strong>1:1</strong> styling</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Velaris Studio brand and jewelry preview">
+          <div class="logo-card">
+            <img
+              src="./Velaris-Studio.jpg"
+              width="1000"
+              height="1000"
+              alt="Velaris Studio fine jewelry logo on ivory background"
+            />
+          </div>
+          <div class="jewel-stage photo-stage" aria-label="Fine jewelry arranged on cream silk">
+            <img
+              src="./hero-jewelry-photo.jpg"
+              width="1600"
+              height="1200"
+              alt="Gold rings and pearl necklace arranged on cream silk"
+            />
+          </div>
+          <div class="hero-note">
+            <span>New</span>
+            The Aurel line: polished forms, warm settings, quiet sparkle.
+          </div>
+        </div>
+      </section>
+
+      <section class="category-showcase" aria-label="Shop featured jewelry categories">
+        <button type="button" data-filter-shortcut="rings" data-scroll-target="collections" data-testid="category-rings">
+          <img src="./product-ring-signet.jpg" alt="Gold signet ring" class="category-photo" />
+          <span>Rings</span>
+          <strong>Bridal bands, signets, stacking silhouettes</strong>
+        </button>
+        <button type="button" data-filter-shortcut="necklaces" data-scroll-target="collections" data-testid="category-necklaces">
+          <img src="./0-3.png" alt="Gold chain necklace" class="category-photo" />
+          <span>Necklaces</span>
+          <strong>Pearl drops and polished gold chains</strong>
+        </button>
+        <button type="button" data-filter-shortcut="earrings" data-scroll-target="collections" data-testid="category-earrings">
+          <img src="./0-2.png" alt="Gold hoop earrings with pearl drops" class="category-photo" />
+          <span>Earrings</span>
+          <strong>Hoops, pearl studs, and giftable pairs</strong>
+        </button>
+      </section>
+
+      <section class="trust-strip" aria-label="Store benefits">
+        <div>
+          <strong>Responsibly sourced</strong>
+          <span>Recycled 14k and 18k gold options</span>
+        </div>
+        <div>
+          <strong>Complimentary care</strong>
+          <span>Annual cleaning and inspection</span>
+        </div>
+        <div>
+          <strong>Gift ready</strong>
+          <span>Signature ivory box and ribbon</span>
+        </div>
+      </section>
+
+      <section class="collection-section" id="collections" aria-labelledby="collection-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">The boutique edit</p>
+            <h2 id="collection-title">Shop by intention.</h2>
+          </div>
+          <p>
+            Filter by jewelry type or search by material, occasion, and mood. Product cards
+            include quick add and a richer product-detail preview.
+          </p>
+        </div>
+
+        <div class="shop-controls" aria-label="Product filters">
+          <label class="search-field">
+            <span class="sr-only">Search products</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <input
+              type="search"
+              placeholder="Search gold, pearl, bridal..."
+              data-search
+              data-testid="input-search"
+            />
+          </label>
+          <div class="filter-row" role="group" aria-label="Filter products by category" data-filter-row>
+            <button class="filter-chip active" type="button" data-filter="all" data-testid="filter-all">All</button>
+            <button class="filter-chip" type="button" data-filter="rings" data-testid="filter-rings">Rings</button>
+            <button class="filter-chip" type="button" data-filter="necklaces" data-testid="filter-necklaces">Necklaces</button>
+            <button class="filter-chip" type="button" data-filter="earrings" data-testid="filter-earrings">Earrings</button>
+            <button class="filter-chip" type="button" data-filter="bracelets" data-testid="filter-bracelets">Bracelets</button>
+          </div>
+        </div>
+
+        <div class="product-grid" data-product-grid aria-live="polite"></div>
+        <p class="empty-state" data-empty-state hidden>No pieces match that search yet. Try “gold” or “bridal.”</p>
+      </section>
+
+      <section class="atelier-section" id="bespoke" aria-labelledby="bespoke-title">
+        <div class="atelier-panel">
+          <p class="eyebrow">Bespoke service</p>
+          <h2 id="bespoke-title">A private design ritual for one-of-one pieces.</h2>
+          <p>
+            Start with a stone, a story, or an existing heirloom. The Velaris bespoke
+            flow pairs material guidance with measured sketches and a final studio fitting.
+          </p>
+          <ol class="process-list">
+            <li>
+              <span>01</span>
+              <strong>Consult</strong>
+              <p>Choose metal, stones, budget, and design direction with the studio.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <strong>Compose</strong>
+              <p>Receive a clean design proposal with size, care, and timing details.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>Set</strong>
+              <p>Approve the final piece and schedule pickup or insured delivery.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="atelier-image atelier-photo" aria-label="Gold diamond pendant necklace on dark silk">
+          <img src="./0-1.png" alt="Gold oval pendant necklace with diamond on dark silk fabric" />
+        </div>
+      </section>
+
+      <section class="journal-section" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading">
+          <p class="eyebrow">Journal</p>
+          <h2 id="journal-title">Notes on wearing and keeping fine jewelry.</h2>
+        </div>
+        <div class="journal-grid">
+          <article>
+            <span>Care</span>
+            <h3>How to keep gold luminous between cleanings</h3>
+            <p>Soft cloths, separate storage, and a habit of removing pieces before fragrance.</p>
+          </article>
+          <article>
+            <span>Styling</span>
+            <h3>Building a bridal stack that still feels like you</h3>
+            <p>Balance one sculptural anchor with slimmer bands that can move through daily life.</p>
+          </article>
+          <article>
+            <span>Materials</span>
+            <h3>Choosing pearls for modern wear</h3>
+            <p>Shape, luster, and scale matter more than perfection when the feeling is personal.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit-section" id="visit" aria-labelledby="visit-title">
+        <div class="visit-copy">
+          <p class="eyebrow">Private appointments</p>
+          <h2 id="visit-title">See the collection with a stylist.</h2>
+          <p>
+            Use this working form to preview how appointment capture could feel on the site.
+            It validates the basics and shows a confirmation state without sending anything.
+          </p>
+        </div>
+        <form class="appointment-form" data-appointment-form>
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required data-testid="input-name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required data-testid="input-email" />
+            </label>
+          </div>
+          <label>
+            What are you looking for?
+            <select name="interest" required data-testid="select-interest">
+              <option value="">Select an interest</option>
+              <option>Engagement or bridal</option>
+              <option>Everyday gold</option>
+              <option>Gift consultation</option>
+              <option>Bespoke design</option>
+            </select>
+          </label>
+          <label>
+            Notes
+            <textarea
+              name="notes"
+              rows="4"
+              placeholder="Tell us about your timeline, budget, stone preference, or occasion."
+              data-testid="textarea-notes"
+            ></textarea>
+          </label>
+          <button class="primary-button full-width" type="submit" data-testid="button-appointment-submit">
+            Request appointment
+          </button>
+          <p class="form-status" data-form-status role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img
+          src="./Velaris-Studio.jpg"
+          width="56"
+          height="56"
+          alt="Velaris Studio monogram"
+          class="footer-mark"
+        />
+        <p>Velaris Studio</p>
+      </div>
+      <p>Fine jewelry concept storefront. Built for preview with working browse, bag, and checkout interactions.</p>
+    </footer>
+
+    <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true" data-cart-drawer>
+      <div class="cart-backdrop" data-cart-close></div>
+      <section class="cart-panel" aria-labelledby="cart-title">
+        <div class="cart-header">
+          <div>
+            <p class="eyebrow">Your selection</p>
+            <h2 id="cart-title">Shopping bag</h2>
+          </div>
+          <button class="icon-button" type="button" aria-label="Close shopping bag" data-cart-close data-testid="button-cart-close">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-empty" data-cart-empty>
+          <p>Your bag is empty.</p>
+          <button class="secondary-button" type="button" data-scroll-target="collections" data-cart-close data-testid="button-empty-shop">
+            Browse pieces
+          </button>
+        </div>
+        <div class="cart-summary" data-cart-summary hidden>
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong data-cart-subtotal>$0</strong>
+          </div>
+          <div class="summary-line muted">
+            <span>Shipping</span>
+            <span>Complimentary insured delivery</span>
+          </div>
+          <button class="primary-button full-width" type="button" data-checkout data-testid="button-checkout">
+            Continue to checkout
+          </button>
+          <p>Secure checkout preview. No payment is collected.</p>
+        </div>
+      </section>
+    </aside>
+
+    <dialog class="product-dialog" data-product-dialog aria-labelledby="dialog-title">
+      <button class="icon-button dialog-close" type="button" aria-label="Close product details" data-dialog-close data-testid="button-dialog-close">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="dialog-content" data-dialog-content></div>
+    </dialog>
+
+    <div class="checkout-modal" data-checkout-modal aria-hidden="true">
+      <div class="checkout-backdrop" data-checkout-close></div>
+      <section class="checkout-panel" aria-labelledby="checkout-title">
+        <button class="icon-button checkout-close" type="button" aria-label="Close checkout" data-checkout-close data-testid="button-checkout-close">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <p class="eyebrow">Checkout preview</p>
+        <h2 id="checkout-title">Reserve your Velaris pieces.</h2>
+        <div class="checkout-steps">
+          <span class="active">Bag</span>
+          <span>Shipping</span>
+          <span>Payment</span>
+        </div>
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Email
+            <input type="email" required placeholder="you@example.com" data-testid="input-checkout-email" />
+          </label>
+          <label>
+            Delivery city
+            <input type="text" required placeholder="New York" data-testid="input-checkout-city" />
+          </label>
+          <button class="primary-button full-width" type="submit" data-testid="button-place-order">
+            Place preview order
+          </button>
+          <p class="form-status" data-checkout-status role="status"></p>
+        </form>
+      </section>
+    </div>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+    <script src="./app.js" defer></script>
+  <script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="transform:translate(-${scrollX}px,-${scrollY}px);transform-origin:top left">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
